@@ -4,3 +4,5 @@ Obtain information from PubMed:
 * http://stackoverflow.com/questions/17409107/obtaining-data-from-pubmed-using-python
 * https://pypi.python.org/pypi/pubmed-lookup
 
+Some other similar tools/frameworks:
+* http://bioc.sourceforge.net/
