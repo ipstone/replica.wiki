@@ -7,3 +7,6 @@ Obtain information from PubMed:
 Some other similar tools/frameworks:
 * http://bioc.sourceforge.net/
 * https://github.com/neilfws/PubMed
+
+People working in related fields:
+* http://jeffshrager.org/vita/vita.html
